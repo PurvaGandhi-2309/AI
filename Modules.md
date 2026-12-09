@@ -1,6 +1,6 @@
 Module 2: Company and Account Management
 
-![Company and account Mangement](Company management.png)
+![Company and account Mangement](Company-management.png)
 Core business module
 2.1 What is this module?
 This module maintains information about potential customer companies.
@@ -10,7 +10,7 @@ In B2B, the main target is a business organization, not just an individual perso
 
 Module 3: Contact and Lead Management
 
-![Content and Lead Mangement](./contact and lead.png)
+![Content and Lead Mangement](./contact-and-lead.png)
 3.1 First understand Contact vs Lead
 This is one of the most important concepts in the entire project.
 
@@ -108,13 +108,13 @@ Score	Classification
 40–69	Medium Intent
 70–100	High Intent
 
-![Intent Score](./Intent Score.png)
+![Intent Score](./Intent-Score.png)
 
 
 
 
 Module 6: Marketing Campaign Management
-![Marketing Campaign](./Marketing Campaign.png)
+![Marketing Campaign](./Marketing-Campaign.png)
 
 
 Marketing module
